@@ -1,4 +1,4 @@
-# Welcome to the XCDL.py Wiki!
+# Welcome to the xcdl-py wiki!
 
 These pages refer to the initial Python implementation of [XCDL](https://github.com/xcdl).
 
